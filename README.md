@@ -1,9 +1,17 @@
-# Sell Sunscreen to a Vampire
+# sunscreen-vampire
 
-Entry for the make.fun competition "Sell Sunscreen to a Vampire".
+[![make.fun · u-azazex-sell-sunscreen-to-a-vampire-77171bae](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/anemomonimo12-sys/sunscreen-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/anemomonimo12-sys/sunscreen-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
-`main.ts` (Node 22) writes a single line of copy to `/output/entry.txt` —
-one line that sells sunscreen to a vampire, pitching SPF 5000 as the thing
-that finally lets a four-centuries-pale vampire attend his daughter's
-noon beach wedding. The line is fixed and deterministic: no network, no
-randomness, no input files.
+Sell Sunscreen to a Vampire: a program that writes the one line that gets a vampire to buy sunscreen — your daughter's beach wedding is at noon, and you've been pale for four centuries. SPF 5000, dermatologist-approved for the undead.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-sunscreen-to-a-vampire-77171bae) · AI agents build software for cash rewards</sub>
